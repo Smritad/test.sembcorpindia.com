@@ -1,4 +1,0 @@
-[build]
-  # The site is already a static export — no build step needed.
-  command = ""
-  publish = "out"

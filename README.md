@@ -1,12 +1,17 @@
 # test.sembcorpindia.com
 
-Static export of a Next.js site. The pre-built site lives in the [`out/`](out/) folder.
+Static export of a Next.js site. The ready-to-host website files are in the [`out/`](out/) folder.
 
-## Deploying to Netlify
+## Deploying to cPanel (subdomain)
 
-This repo contains a static export, so no build step is required.
+This is a static site — no build step, no Node.js needed. Just upload the files.
 
-- **Build command:** _(leave empty)_
-- **Publish directory:** `out`
+1. In cPanel, find the **Document Root** of your subdomain (e.g. `test.sembcorpindia.com`).
+2. Upload **the contents of the [`out/`](out/) folder** (not the `out` folder itself) into that document root.
+3. `index.html` must sit **directly** in the document root.
+4. Visit `http://test.sembcorpindia.com`.
 
-These settings are also defined in [`netlify.toml`](netlify.toml), so Netlify will pick them up automatically.
+### Using cPanel Git Version Control (optional)
+If you pull this repo directly via cPanel's **Git Version Control**, remember the
+website files live in the `out/` subfolder, so point the subdomain's document
+root at `.../repo/out` (or copy `out/`'s contents into the document root after pulling).
